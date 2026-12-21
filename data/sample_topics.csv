@@ -1,0 +1,18 @@
+id,name,subject,weightage,difficulty,est_hours
+bio_cell,Cell structure & function,Biology,5.0,3,10
+bio_genetics,Genetics & inheritance,Biology,6.0,4,14
+bio_human_phys,"Human physiology (digestion, circulation, nervous)",Biology,8.0,4,18
+bio_plant,Plant physiology & photosynthesis,Biology,4.0,3,9
+bio_ecology,Ecology & evolution,Biology,3.5,2,7
+bio_micro,Microbiology & immunity,Biology,4.0,3,8
+bio_repro,Reproduction & development,Biology,3.5,3,8
+chem_physical,"Physical chemistry (stoichiometry, equilibrium, thermo)",Chemistry,9.0,5,20
+chem_organic,"Organic chemistry (hydrocarbons, functional groups)",Chemistry,10.0,5,22
+chem_inorganic,"Inorganic chemistry (periodic table, bonding)",Chemistry,8.0,3,14
+phy_mechanics,"Mechanics (motion, forces, energy)",Physics,9.0,4,18
+phy_electricity,Electricity & magnetism,Physics,9.0,5,20
+phy_waves_optics,"Waves, sound & optics",Physics,5.0,4,12
+phy_modern,Modern physics & thermodynamics,Physics,4.0,3,9
+eng_grammar,English grammar & vocabulary,English,6.0,2,8
+eng_comprehension,English comprehension,English,3.0,2,5
+logic_reasoning,Logical reasoning,Logical Reasoning,3.0,2,6
